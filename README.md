@@ -7,9 +7,9 @@ _**[Notice : This tool has only been tested on iPhone 6 and 5S running (iOS 8.0)
 
 **Links :** 1) Homebrew Missing Package Manager; https://brew.sh/ and 2) Legacy iOS Kit; https://github.com/LukeZGD/Legacy-iOS-Kit.
 
-For **Xcode Tools**, all you have to do is open a terminal window in your mac and type in this command, **xcode-select --install**
+For **Xcode Tools**, all you have to do is open a terminal window in your mac and type in this command, `xcode-select --install`
 
-**Usage :** Use the Legacy iOS Kit tool to boot a SSH Ramdisk on your device. Then just open a terminal window and drag and drop the the **cracktivasi0n.sh** shell script on to the terminal.
+**Usage :** Use the Legacy iOS Kit tool to boot a SSH Ramdisk on your device. Then just open a terminal window and drag and drop the the `cracktivat0r.sh` shell script on to the terminal.
 
 There you go, the script will then automatically delete the setup.app from the root filesystem of your iDevice and auto reboot to the home screen.
 
